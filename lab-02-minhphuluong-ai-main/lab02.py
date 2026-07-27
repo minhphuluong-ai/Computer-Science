@@ -14,7 +14,7 @@ def main():
     print(f"{damage} damage inficted, enemy HP is now {hp}.")
     # part 2
 
-    lab_mark = 9
+    lab_mark = 8
     midterm_mark = 40
     final_exam_mark = 135
 
